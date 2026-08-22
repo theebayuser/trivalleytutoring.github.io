@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tri-Valley Tutoring</title>
+<meta name="description" content="Tri-Valley Tutoring — personalized one-on-one tutoring in math, science, and test prep for students across the Tri-Valley area.">
+<style>
+  :root{
+    --bg:#ffffff; --surface:#f5f7fa; --text:#16202c; --muted:#5b6875;
+    --brand:#1d5fa8; --brand-dark:#164a83; --accent:#e8f0fa; --line:#dde4ec;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#10151b; --surface:#171e27; --text:#e9eef4; --muted:#9daab8;
+      --brand:#6aa9ea; --brand-dark:#8cc0f5; --accent:#1b2735; --line:#25313f;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  a{color:var(--brand)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;flex-wrap:wrap}
+  .logo{font-weight:700;font-size:1.15rem;letter-spacing:-.01em;text-decoration:none;color:var(--text)}
+  .logo span{color:var(--brand)}
+  .nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  .nav a{text-decoration:none;color:var(--muted);font-size:.95rem}
+  .nav a:hover{color:var(--brand)}
+  .hero{padding:72px 0 56px;text-align:center}
+  .hero h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+  .hero p{font-size:1.12rem;color:var(--muted);max-width:620px;margin:0 auto 28px}
+  .btn{
+    display:inline-block;background:var(--brand);color:#fff;text-decoration:none;
+    padding:13px 26px;border-radius:8px;font-weight:600
+  }
+  .btn:hover{background:var(--brand-dark);color:#fff}
+  .btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--line);margin-left:10px}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.5rem;letter-spacing:-.01em;margin:0 0 8px}
+  .lede{color:var(--muted);margin:0 0 28px}
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:1.05rem}
+  .card p{margin:0;color:var(--muted);font-size:.95rem}
+  .steps{counter-reset:step;list-style:none;padding:0;margin:0;display:grid;gap:16px}
+  .steps li{padding-left:46px;position:relative;color:var(--muted)}
+  .steps li strong{display:block;color:var(--text)}
+  .steps li::before{
+    counter-increment:step;content:counter(step);
+    position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;
+    background:var(--accent);color:var(--brand);font-weight:700;
+    display:flex;align-items:center;justify-content:center;font-size:.9rem
+  }
+  footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">Tri-Valley <span>Tutoring</span></a>
+    <nav><ul>
+      <li><a href="#subjects">Subjects</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1>Personalized tutoring that builds real confidence</h1>
+    <p>One-on-one help in math, science, and test prep for middle school, high school, and college students across the Tri-Valley area — online or in person.</p>
+    <a class="btn" href="#contact">Get started</a>
+    <a class="btn ghost" href="#subjects">See subjects</a>
+  </div>
+
+  <section id="subjects" class="wrap">
+    <h2>Subjects we cover</h2>
+    <p class="lede">Sessions are built around your student's actual coursework, not a generic curriculum.</p>
+    <div class="grid">
+      <div class="card"><h3>Mathematics</h3><p>Pre-algebra through calculus, including geometry, algebra II, precalculus, and statistics.</p></div>
+      <div class="card"><h3>Science</h3><p>Biology, chemistry, and physics — concepts, lab reports, and problem sets.</p></div>
+      <div class="card"><h3>Test preparation</h3><p>SAT, ACT, and AP exams: content review, pacing strategy, and full practice tests.</p></div>
+      <div class="card"><h3>Study skills</h3><p>Organization, note-taking, and time management habits that carry across every class.</p></div>
+    </div>
+  </section>
+
+  <section id="how" class="wrap">
+    <h2>How it works</h2>
+    <p class="lede">Simple to start, easy to adjust as the school year moves.</p>
+    <ol class="steps">
+      <li><strong>Reach out</strong>Tell us the subject, grade level, and what's been difficult.</li>
+      <li><strong>Free consultation</strong>We talk through goals and match a tutor to your student.</li>
+      <li><strong>Weekly sessions</strong>Regular one-on-one meetings, online or in person.</li>
+      <li><strong>Track progress</strong>Ongoing feedback so you can see what's improving.</li>
+    </ol>
+  </section>
+
+  <section id="contact" class="wrap">
+    <h2>Get in touch</h2>
+    <p class="lede">Questions about availability, rates, or scheduling? Send us a note and we'll get back to you.</p>
+    <p><a class="btn" href="mailto:info@trivalleytutoring.com">Email us</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Tri-Valley Tutoring. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
