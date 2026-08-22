@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tri-Valley Tutoring &ndash; two design prototypes</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/youtube-profile-picture.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1E1E1E; --soft:#55514F; --faint:#857F7C; --maroon:#570021; --gold:#C9973A; --line:rgba(87,0,33,.16); }
+  *,*::before,*::after { box-sizing:border-box; }
+  body { margin:0; background:#FBF9F5; color:var(--ink);
+         font-family:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif; font-size:17px; line-height:1.6; }
+  .wrap { max-width:1060px; margin:0 auto; padding:clamp(36px,6vw,72px) clamp(20px,5vw,48px) 72px; }
+  .kicker { font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.08em;
+            text-transform:uppercase; color:var(--maroon); margin:0 0 10px; }
+  h1 { font-family:"Space Grotesk",sans-serif; font-weight:700; margin:0 0 14px;
+       font-size:clamp(2rem,5vw,3rem); letter-spacing:-.035em; line-height:1.05; }
+  p.lede { max-width:62ch; color:var(--soft); margin:0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:24px; margin-top:40px; }
+  .opt { border:1px solid var(--line); border-radius:3px; background:#fff; padding:26px; }
+  .opt--a { border-top:3px solid #D94452; }
+  .opt--b { border-top:3px solid var(--maroon); }
+  .opt h2 { font-family:"Space Grotesk",sans-serif; font-weight:700; margin:0 0 6px;
+            font-size:1.4rem; letter-spacing:-.025em; }
+  .opt .num { font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--faint); display:block; margin-bottom:6px; }
+  .opt p { color:var(--soft); font-size:15.5px; }
+  .opt ul { margin:14px 0 20px; padding-left:18px; font-size:15px; color:var(--soft); }
+  .opt li { padding:2px 0; }
+  .links { display:flex; flex-wrap:wrap; gap:10px; }
+  .links a { display:inline-flex; align-items:center; gap:8px; text-decoration:none;
+             font-family:"IBM Plex Mono",monospace; font-size:13px; padding:10px 15px;
+             border:1px solid var(--maroon); border-radius:2px; color:var(--maroon); background:#fff; }
+  .links a:first-child { background:var(--maroon); color:#fff; }
+  .links a:hover { background:rgba(87,0,33,.08); color:var(--maroon); }
+  .links a:first-child:hover { background:#430019; color:#fff; }
+  .note { margin-top:44px; padding-top:18px; border-top:1px solid var(--line);
+          font-size:14.5px; color:var(--faint); max-width:70ch; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Prototypes &middot; pick one</p>
+  <h1>Two directions for Tri-Valley Tutoring</h1>
+  <p class="lede">Both are hand-written HTML and CSS with no framework, no build step, and no third-party JavaScript. Every word, image, link, and price comes from the live site; only the five spelling errors were corrected. Two pages are built per direction so you can judge both a marketing page and a dense data page.</p>
+
+  <div class="grid">
+    <div class="opt opt--a">
+      <span class="num">Direction 1</span>
+      <h2>Answer sheet</h2>
+      <p>The page as a standardized test form: pre-printed rules, fill-in bubbles, a boxed header row, and Courier labels.</p>
+      <ul>
+        <li>Nav is a form header: Name / Subject / Tutors fields</li>
+        <li>Facts are answer rows with filled bubbles</li>
+        <li>Rates are a Section A&ndash;D answer grid with dot leaders</li>
+        <li>Stats read as a score report</li>
+        <li>Footer closes on &ldquo;Do not write below this line&rdquo;</li>
+      </ul>
+      <div class="links">
+        <a href="answer-sheet/">Home</a>
+        <a href="answer-sheet/tutoring-2/">Tutoring &amp; rates</a>
+      </div>
+    </div>
+
+    <div class="opt opt--b">
+      <span class="num">Direction 2</span>
+      <h2>Coordinate plane</h2>
+      <p>The whole site is one sheet of graph paper. Content sits on white cards pinned to the grid; sections are ticks on the x-axis.</p>
+      <ul>
+        <li>CSS-only graph paper, continuous behind every section</li>
+        <li>Hero is a hand-drawn plot that draws itself once on load</li>
+        <li>Section headings are axis ticks: x = 1, x = 2, &hellip;</li>
+        <li>Stats are plotted points with drop lines</li>
+        <li>Rates are monospaced tables snapped to the grid</li>
+      </ul>
+      <div class="links">
+        <a href="coordinate-plane/">Home</a>
+        <a href="coordinate-plane/tutoring-2/">Tutoring &amp; rates</a>
+      </div>
+    </div>
+  </div>
+
+  <p class="note">In these prototypes the Tutors, About Us, and Resources links point at the current live site so you can compare side by side. Once you pick a direction, those pages get built in the same style and the links become local.</p>
+</div>
+</body>
+</html>
